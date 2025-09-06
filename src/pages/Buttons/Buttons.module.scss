@@ -1,0 +1,14 @@
+.groupRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.6rem;
+}
+
+.label {
+  color: #474747;
+}
+
+.label::before {
+  content: "○ ";
+}

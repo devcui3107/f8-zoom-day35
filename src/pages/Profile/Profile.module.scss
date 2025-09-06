@@ -1,0 +1,77 @@
+.profile {
+  margin: 0 auto;
+  justify-items: center;
+  width: 350px;
+  max-width: 100%;
+  min-height: 500px;
+  padding: 20px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--primary-color), #ffffff);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.profileImage {
+  width: 100%;
+  height: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.profileImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.profileInfo {
+  border-radius: 16px;
+  max-width: 350px;
+  margin-top: 20px;
+}
+
+.profileTitle {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.profileDetails {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  align-items: center;
+  row-gap: 12px;
+}
+
+.profileLabel {
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.profileValue {
+  font-weight: 400;
+  padding: 4px 8px;
+  border-radius: 6px;
+  word-break: break-word;
+}
+
+.loading {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #016d67;
+  text-align: center;
+  letter-spacing: 2px;
+  position: relative;
+}
+
+.loading::after {
+  content: "";
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  margin-left: 0.3em;
+  border-radius: 50%;
+  background-color: #016d67;
+  animation: loading-dots 1s infinite steps(3);
+}

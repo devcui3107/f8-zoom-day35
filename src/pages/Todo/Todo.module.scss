@@ -1,0 +1,158 @@
+.todo {
+  margin: 0 auto;
+  width: 500px;
+  max-width: 100%;
+  padding: 30px 20px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 41px -3px rgba(0, 0, 0, 0.3);
+}
+.todoForm {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--primary-color);
+  height: 50px;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+.todoInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  height: 100%;
+  background: transparent;
+  padding-left: 16px;
+  font-size: 1.6rem;
+}
+
+.todoSubmit {
+  font-weight: bold;
+  font-size: 1.4rem;
+  height: 100%;
+  padding: 0 12px;
+  border: none;
+  color: #fff;
+  background: var(--primary-color);
+  cursor: pointer;
+}
+
+.todoList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.todoItem {
+  display: flex;
+  align-items: center;
+  border-radius: 12px;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #e1e1e1;
+
+  &.done {
+    .todoLabel {
+      text-decoration: line-through;
+      font-style: italic;
+      color: #ccc;
+    }
+  }
+}
+
+.todoCheckbox {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--primary-color);
+  border-radius: 99px;
+  background: white;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.todoCheckbox:hover {
+  background: #e6f7f6;
+}
+
+.todoCheckbox::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 6px;
+  width: 5px;
+  height: 10px;
+  border-right: 2px solid white;
+  border-bottom: 2px solid white;
+  transform: rotate(45deg) scale(0);
+  opacity: 0;
+  transition: all 0.2s ease;
+}
+
+.todoCheckbox:checked {
+  background: var(--primary-color);
+}
+
+.todoCheckbox:checked::after {
+  transform: rotate(45deg) scale(1);
+  opacity: 1;
+}
+
+.todoLabel {
+  margin-left: 12px;
+}
+
+.todoDelete {
+  border: none;
+  outline: none;
+  margin-left: auto;
+  background: transparent;
+  cursor: pointer;
+  transition: color 0.25s;
+}
+
+.todoDelete svg {
+  color: var(--primary-color);
+}
+
+.todoDelete:hover svg {
+  color: red;
+}
+
+.todoStatistics {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.todoStatistic {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  font-style: italic;
+  color: #4d4d4d;
+  flex: 1;
+}
+
+.todoStatisticNum {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.todoEmpty {
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 500;
+  font-style: italic;
+  color: #565656;
+}

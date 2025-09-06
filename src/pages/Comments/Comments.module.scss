@@ -1,0 +1,128 @@
+.comment {
+  width: 700px;
+  max-width: 100%;
+  margin: 0 auto;
+  color: #333;
+}
+
+/* ----- Form ----- */
+.commentForm {
+  background: #f0f8f8;
+  padding: 20px 16px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+  display: grid;
+  gap: 16px;
+}
+
+.commentTitle {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 8px;
+}
+
+.commentInputs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+/* Input và textarea */
+.commentInput,
+.commentTextarea {
+  font-family: inherit;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 1.6rem;
+  outline: none;
+  transition: all 0.3s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.commentInput:focus,
+.commentTextarea:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(1, 109, 103, 0.15);
+}
+
+.commentTextarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Button */
+.commentSubmit {
+  justify-self: end;
+  background-color: var(--primary-color);
+  color: #fff;
+  font-weight: 600;
+  padding: 12px 20px;
+  font-size: 1.4rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.commentSubmit:hover {
+  background-color: #014f4b;
+}
+
+/* ----- Comment List ----- */
+.commentList {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.commentItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  padding: 12px 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.commentAvatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.commentBody {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.commentTime {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 1.2rem;
+}
+
+.commentAuthor {
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.commentEmail {
+  margin: 8px 0 12px;
+  color: #014f4b;
+  font-size: 1.2rem;
+}
+
+.commentContent {
+  font-size: 1.4rem;
+  color: #555;
+  margin-top: 4px;
+}

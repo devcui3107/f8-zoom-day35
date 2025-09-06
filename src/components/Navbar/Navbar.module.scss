@@ -1,0 +1,39 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  background: #fe7621;
+  height: 50px;
+}
+
+.container {
+  width: var(--container);
+  max-width: 100%;
+  margin: 0 auto;
+  height: 100%;
+}
+
+.navbarList {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.navbarItem {
+  height: 100%;
+}
+
+.navbarItem > * {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 1.2rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.active {
+  color: #fe7621;
+  background: #fff;
+}
